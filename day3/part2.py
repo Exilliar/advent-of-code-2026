@@ -25,11 +25,9 @@ for y in range(grid.totalRows):
         sizeY = grid.totalRows - y
         topLeft = grid.getVal(x, y)
         for testY in range(1, sizeX):
-            currX = x + testY
             for testX in range(sizeY):
                 if (testY == 0 and testX == 0):
                     continue
-                currY = y + testX
                 topRightX = x + testY
                 topRightY = y + testX
                 topRight = grid.getVal(topRightX, topRightY)
